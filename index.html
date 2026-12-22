@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b09">
+<title>STUDS.LK | Football Boots</title>
+<style>
+:root{--bg:#050b08;--panel:#0b1711;--panel2:#102319;--green:#a7f542;--green2:#70b936;--white:#f3f7f2;--muted:#9eaea2;--line:rgba(125,190,112,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 12%,rgba(20,78,43,.25),transparent 34%),radial-gradient(ellipse at 88% 46%,rgba(17,66,39,.19),transparent 32%),linear-gradient(145deg,#050b08 0%,#07120c 48%,#050a07 100%);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.5}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+.announcement{background:var(--green);color:#10150c;text-align:center;padding:8px 12px;font-size:.76rem;font-weight:800;letter-spacing:1px}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,rgba(5,15,9,.97),rgba(9,24,15,.96),rgba(5,13,8,.97));backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-weight:950;letter-spacing:2px;font-size:1.35rem}.logo span{color:var(--green)}
+.links{display:flex;align-items:center;gap:22px;color:#d4ddd2;font-size:.87rem}.links a:hover{color:var(--green)}
+.cart-nav{border:1px solid var(--line);padding:9px 13px;border-radius:5px;color:var(--green);font-weight:800;white-space:nowrap}
+.cart-count{display:inline-grid;place-items:center;background:var(--green);color:#10150c;border-radius:50%;width:20px;height:20px;font-size:.72rem;margin-left:5px}
+.hero{max-width:1200px;margin:auto;padding:82px 22px 78px;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.eyebrow{color:var(--green);font-size:.7rem;letter-spacing:3px;font-weight:900;text-transform:uppercase}
+h1{font-size:clamp(3rem,7vw,6rem);line-height:.92;letter-spacing:-3px;margin:17px 0 20px}h1 span{color:var(--green)}
+.hero-copy{max-width:620px;color:var(--muted);font-size:1rem}.hero-visual{min-width:0;display:grid;place-items:center;position:relative;isolation:isolate}.hero-visual:before{content:"";position:absolute;width:min(90%,440px);aspect-ratio:1;border:1px solid rgba(167,245,66,.15);border-radius:50%;background:radial-gradient(circle,rgba(167,245,66,.13),rgba(167,245,66,.035) 48%,transparent 72%);z-index:-1}.hero-visual img{display:block;width:100%;max-width:540px;height:auto;object-fit:contain;filter:drop-shadow(0 22px 32px rgba(0,0,0,.48));animation:bootFloat 4.5s ease-in-out infinite}
+@keyframes bootFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+@media(prefers-reduced-motion:reduce){.hero-visual img{animation:none}}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.btn{border:0;border-radius:4px;padding:12px 18px;background:var(--green);color:#10150c;font-weight:900;cursor:pointer;display:inline-block;text-align:center}.btn:hover{background:#c3ff7a}
+.btn-outline{background:transparent;color:var(--white);border:1px solid var(--line)}.btn-outline:hover{background:var(--panel2);color:var(--green)}
+.hero-panel{background:radial-gradient(circle at 80% 5%,rgba(167,245,66,.13),transparent 45%),var(--panel);border:1px solid var(--line);border-radius:10px;padding:27px}
+.hero-price{font-size:clamp(2.3rem,5vw,3.5rem);font-weight:950;color:var(--green);line-height:1.1;margin:12px 0}
+.hero-panel p{color:var(--muted);font-size:.9rem}.stats{display:flex;gap:25px;margin-top:24px}.stats strong{display:block;font-size:1.25rem}.stats small{color:var(--muted)}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(100deg,#09150e,#102419 50%,#09150e)}
+.strip-inner{max-width:1200px;margin:auto;padding:17px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.strip-item{display:flex;align-items:center;gap:12px}.strip-icon{color:var(--green);font-size:1.3rem}.strip-item b{display:block;font-size:.85rem}.strip-item small{color:var(--muted);font-size:.75rem}
+.section{max-width:1200px;margin:auto;padding:64px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:24px}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-1px;margin:5px 0} .sub{color:var(--muted);font-size:.9rem;margin:0}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:24px}.filter,.search{border:1px solid var(--line);background:var(--panel);color:var(--white);border-radius:4px;padding:10px 13px;font-size:.84rem}
+.filter{cursor:pointer}.filter.active,.filter:hover{background:var(--green);color:#10150c;border-color:var(--green)}.search{min-width:190px;flex:1;outline:none}.search:focus{border-color:var(--green)}
+.group-title{display:flex;align-items:center;gap:12px;margin:32px 0 14px;font-size:1.1rem}.group-title:after{content:"";height:1px;background:var(--line);flex:1}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.product{background:linear-gradient(155deg,rgba(17,42,27,.96),rgba(8,18,12,.98) 72%);border:1px solid rgba(125,190,112,.13);border-radius:7px;overflow:hidden;transition:.2s;min-width:0}.product:hover{transform:translateY(-3px);border-color:var(--green2)}
+.photo{aspect-ratio:1.2/1;background:#172019;display:grid;place-items:center;overflow:hidden;cursor:zoom-in}.photo img{width:100%;height:100%;object-fit:contain;display:block;transition:.25s}.product:hover .photo img{transform:scale(1.04)}
+.pinfo{padding:13px}.tag{font-size:.65rem;color:var(--green);font-weight:900;letter-spacing:1px;text-transform:uppercase}.pinfo h3{font-size:.94rem;margin:5px 0}.price{font-size:1rem;font-weight:900}.size-row{display:flex;align-items:center;gap:8px;margin-top:12px}.size-row label{font-size:.75rem;color:var(--muted)}.size-select{background:#0b100c;color:var(--white);border:1px solid var(--line);border-radius:3px;padding:7px;flex:1;min-width:0}
+.add{margin-top:10px;width:100%;padding:10px;border:1px solid var(--green);background:transparent;color:var(--green);font-weight:900;border-radius:3px;cursor:pointer;font-size:.8rem}.add:hover{background:var(--green);color:#10150c}
+.no-results{color:var(--muted);padding:22px 0}
+.brand-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.brand-card{background:linear-gradient(135deg,#173b25 0%,#0d2115 48%,#09130d 100%);border:1px solid var(--line);padding:23px;border-radius:7px}.brand-card strong{font-size:1.4rem}.brand-card p{color:var(--muted);font-size:.85rem;margin-bottom:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:linear-gradient(145deg,#10281a,#0a1710 78%);border:1px solid rgba(125,190,112,.14);padding:20px;border-radius:7px}.step-num{color:var(--green);font-weight:950;font-size:1.3rem}.step h3{margin:8px 0 5px;font-size:1rem}.step p{margin:0;color:var(--muted);font-size:.84rem}
+.faq{max-width:850px}.faq details{border-bottom:1px solid var(--line);padding:16px 0}.faq summary{cursor:pointer;font-weight:800}.faq details p{color:var(--muted);font-size:.88rem;margin-bottom:0}
+.contact-panel{background:radial-gradient(ellipse at 85% 50%,rgba(57,130,72,.25),transparent 45%),linear-gradient(120deg,#153522,#0b1b11 65%,#08120b);border:1px solid var(--line);border-radius:9px;padding:27px;display:flex;align-items:center;justify-content:space-between;gap:20px}.contact-panel p{color:var(--muted);margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:28px 22px;text-align:center;color:var(--muted);font-size:.8rem}footer b{color:var(--green)}
+/* cart and checkout */
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.76);z-index:40;padding:18px;overflow:auto}.overlay.show{display:flex;align-items:flex-start;justify-content:center}
+.dialog{width:min(680px,100%);background:var(--panel);border:1px solid var(--line);border-radius:9px;margin:35px auto;padding:22px;position:relative}
+.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:16px}.dialog-top h2{font-size:1.6rem;margin:0}
+.close{background:transparent;border:0;color:var(--white);font-size:1.8rem;cursor:pointer;line-height:1}
+.cart-line{display:grid;grid-template-columns:65px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.cart-line img{width:65px;height:58px;object-fit:contain;background:#172019;border-radius:4px}.cart-line strong{font-size:.88rem}.cart-line small{display:block;color:var(--muted)}.remove{border:0;background:transparent;color:#ff8b8b;cursor:pointer;font-size:.78rem}
+.total{display:flex;justify-content:space-between;font-weight:900;font-size:1.1rem;padding:17px 0}.empty-cart{color:var(--muted);padding:15px 0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:.78rem;color:#c5cec3;font-weight:700}.field input,.field textarea,.field select{width:100%;background:#090e0a;border:1px solid var(--line);border-radius:4px;padding:11px;color:var(--white);outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green)}.field textarea{min-height:75px;resize:vertical}.form-note{font-size:.76rem;color:var(--muted);margin:12px 0}.submit{width:100%;margin-top:13px}.back{border:0;background:transparent;color:var(--green);cursor:pointer;padding:8px 0;font-weight:800}
+.modal-photo{width:100%;max-height:60vh;object-fit:contain;background:#172019;border-radius:5px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:590px){.nav{padding:13px 15px}.links{gap:10px;font-size:.75rem}.links a:nth-child(2){display:none}.hero,.section{padding-left:15px;padding-right:15px}.hero{padding-top:52px;grid-template-columns:1fr;gap:12px}.hero-visual{margin-top:12px}.hero-visual img{max-width:420px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.pinfo{padding:10px}.pinfo h3{font-size:.85rem}.section-head{align-items:flex-start;flex-direction:column}.strip-inner{padding:14px 15px;grid-template-columns:1fr;gap:12px}.brand-cards,.steps{grid-template-columns:1fr}.contact-panel{align-items:flex-start;flex-direction:column}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.stats{gap:17px}}
+</style>
+</head>
+<body>
+<header><nav class="nav">
+<a class="logo" href="#">STUDS<span>.</span>LK</a>
+<div class="links"><a href="#shop">Shop</a><a href="#brands">Brands</a><a href="#how">How to order</a><button class="cart-nav" id="openCart">CART <span class="cart-count" id="cartCount">0</span></button></div>
+</nav></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">Built for your next match</div><h1>OWN THE<br><span>GAME.</span></h1>
+<p class="hero-copy">Find your next pair at STUDS.LK. Explore indoor and outdoor football boots from Nike, Adidas and Saibi — then choose your size and place your order.</p>
+<div class="actions"><a class="btn" href="#shop">SHOP THE COLLECTION</a><a class="btn btn-outline" href="#how">HOW IT WORKS</a></div></div>
+<div class="hero-visual"><img src="images/hero-boots.png" alt="Floating black football boot with neon green detailing"></div>
+</section>
+<div class="strip"><div class="strip-inner">
+<div class="strip-item"><span class="strip-icon">◈</span><div><b>Choose your pair</b><small>Browse the collection</small></div></div>
+<div class="strip-item"><span class="strip-icon">◎</span><div><b>Select your size</b><small>EU sizes 39 to 43</small></div></div>
+<div class="strip-item"><span class="strip-icon">↗</span><div><b>Order via WhatsApp</b><small>Send your checkout details</small></div></div>
+</div></div>
+<section class="section" id="shop">
+<div class="section-head"><div><div class="eyebrow">Explore the collection</div><h2>FIND YOUR BOOTS</h2><p class="sub">Choose a brand, playing surface or search by name.</p></div></div>
+<div class="filters" id="filters">
+<button class="filter active" data-filter="all">All boots</button><button class="filter" data-filter="Nike">Nike</button><button class="filter" data-filter="Adidas">Adidas</button><button class="filter" data-filter="Saibi">Saibi</button><button class="filter" data-filter="Indoor">Indoor</button><button class="filter" data-filter="Outdoor">Outdoor</button><input class="search" id="search" type="search" placeholder="Search boots..." aria-label="Search boots">
+</div><div id="catalog"></div>
+</section>
+<section class="section" id="brands"><div class="eyebrow">Our collection</div><h2>BRANDS ON THE LINE-UP</h2><p class="sub" style="margin-bottom:22px">Explore boots from three brands.</p>
+<div class="brand-cards"><div class="brand-card"><strong>NIKE</strong><p>Indoor and outdoor options, including Mercurial Vapor 17 listings.</p></div><div class="brand-card"><strong>ADIDAS</strong><p>Indoor and outdoor options, including F50 and Predator listings.</p></div><div class="brand-card"><strong>SAIBI</strong><p>Outdoor boot options in the STUDS.LK collection.</p></div></div>
+</section>
+<section class="section" id="how"><div class="eyebrow">Simple steps</div><h2>HOW TO ORDER</h2><p class="sub" style="margin-bottom:22px">Your order starts here and is sent to our WhatsApp for confirmation.</p>
+<div class="steps"><div class="step"><div class="step-num">01</div><h3>Pick your boots</h3><p>Browse the collection and add your preferred boots to the cart.</p></div><div class="step"><div class="step-num">02</div><h3>Choose your size</h3><p>Select your EU size from 39 to 43 for each pair.</p></div><div class="step"><div class="step-num">03</div><h3>Checkout on WhatsApp</h3><p>Enter your contact and delivery details, then send the prepared order message.</p></div></div>
+</section>
+<section class="section"><div class="eyebrow">Need to know?</div><h2>FREQUENTLY ASKED QUESTIONS</h2>
+<div class="faq"><details><summary>What sizes are available?</summary><p>The website currently offers size choices from EU 39 to EU 43. Please confirm your selected size is available when your order is reviewed.</p></details><details><summary>How much does each boot cost?</summary><p>Every boot currently listed on STUDS.LK is priced at Rs. 10,500.</p></details><details><summary>How do I place an order?</summary><p>Add your boots to the cart, complete the checkout form and send the prepared order through WhatsApp. Your order is not submitted until you press Send in WhatsApp.</p></details><details><summary>How will delivery be arranged?</summary><p>Delivery details and arrangements can be confirmed directly with STUDS.LK after your WhatsApp order is received.</p></details></div>
+</section>
+<section class="section" style="padding-top:0"><div class="contact-panel"><div><div class="eyebrow">Questions about an order?</div><h2>LET'S TALK BOOTS.</h2><p>Contact STUDS.LK on WhatsApp: 0779223994</p></div><a class="btn" href="https://wa.me/94779223994" target="_blank" rel="noopener">CHAT ON WHATSAPP</a></div></section>
+</main>
+<footer><b>STUDS.LK</b><p>Football boots for your game.</p><p>Orders and enquiries: 0779223994</p><small>© 2026 STUDS.LK. All rights reserved.</small></footer>
+
+<div class="overlay" id="cartOverlay"><div class="dialog"><div class="dialog-top"><h2>YOUR CART</h2><button class="close" data-close="cartOverlay" aria-label="Close">&times;</button></div><div id="cartItems"></div><div class="total"><span>Order total</span><span id="cartTotal">Rs. 0</span></div><button class="btn" id="goCheckout" style="width:100%">CONTINUE TO CHECKOUT</button></div></div>
+<div class="overlay" id="checkoutOverlay"><div class="dialog"><div class="dialog-top"><h2>CHECKOUT</h2><button class="close" data-close="checkoutOverlay" aria-label="Close">&times;</button></div><div id="checkoutSummary"></div>
+<form id="checkoutForm"><div class="form-grid">
+<div class="field"><label for="customerName">Full name *</label><input id="customerName" name="customerName" required autocomplete="name" placeholder="Your name"></div>
+<div class="field"><label for="customerPhone">Contact number *</label><input id="customerPhone" name="customerPhone" required type="tel" autocomplete="tel" placeholder="07X XXX XXXX"></div>
+<div class="field full"><label for="address">Delivery address *</label><textarea id="address" name="address" required autocomplete="street-address" placeholder="House number, street and area"></textarea></div>
+<div class="field"><label for="city">City / town *</label><input id="city" name="city" required autocomplete="address-level2" placeholder="Your city"></div>
+<div class="field"><label for="district">District</label><input id="district" name="district" placeholder="Your district"></div>
+<div class="field full"><label for="notes">Additional notes (optional)</label><textarea id="notes" name="notes" placeholder="Any details about your order"></textarea></div>
+</div><p class="form-note">Your details will be placed into a WhatsApp message to STUDS.LK. Check the message and press Send in WhatsApp to submit your order. Do not enter card details or passwords here.</p>
+<button class="btn submit" type="submit">SEND ORDER TO WHATSAPP</button></form><button class="back" id="backToCart">← Back to cart</button>
+</div></div>
+<div class="overlay" id="photoOverlay"><div class="dialog"><div class="dialog-top"><h2 id="photoTitle">BOOT PREVIEW</h2><button class="close" data-close="photoOverlay">&times;</button></div><img class="modal-photo" id="photoLarge" alt=""></div></div>
+
+<script>
+const products=[
+{brand:"Nike",type:"Indoor",name:"Nike Indoor Boot",image:"nike IN 1.jpeg"},
+{brand:"Nike",type:"Indoor",name:"Nike Indoor Boot",image:"nike IN 2.jpeg"},
+{brand:"Nike",type:"Indoor",name:"Nike Indoor Boot",image:"nike IN 3.jpeg"},
+{brand:"Nike",type:"Indoor",name:"Nike Indoor Boot",image:"nike IN 4.jpeg"},
+{brand:"Adidas",type:"Indoor",name:"Adidas F50 Indoor",image:"adidas IN f50 1.jpeg"},
+{brand:"Adidas",type:"Indoor",name:"Adidas F50 Indoor",image:"adidas IN f50 6.jpeg"},
+{brand:"Adidas",type:"Indoor",name:"Adidas Indoor Boot",image:"adidas IN 2.jpeg"},
+{brand:"Adidas",type:"Indoor",name:"Adidas Indoor Boot",image:"adidas IN 3.jpeg"},
+{brand:"Adidas",type:"Indoor",name:"Adidas Indoor Boot",image:"adidas IN 5.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Outdoor Boot",image:"nike OT 1.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Outdoor Boot",image:"nike OT 3.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Outdoor Boot",image:"nike OT 9.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Mercurial Vapor 17",image:"nike OT M VAPOUR 17 2.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Mercurial Vapor 17",image:"nike OTM VAPOUR 17 4.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Mercurial Vapor 17",image:"nike OT M VAOUR 17 5.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Mercurial Vapor 17",image:"nike OT M VAPOUR 17  6.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Mercurial Vapor 17",image:"nike OT M VAPOUR 17  7.jpeg"},
+{brand:"Nike",type:"Outdoor",name:"Nike Mercurial Vapor 17",image:"nike OT M VAPOUR 17  8.jpeg"},
+{brand:"Adidas",type:"Outdoor",name:"Adidas F50 Outdoor",image:"adidas OT f50 1.jpeg"},
+{brand:"Adidas",type:"Outdoor",name:"Adidas F50 Outdoor",image:"adidas OT f50 2.jpeg"},
+{brand:"Adidas",type:"Outdoor",name:"Adidas F50 Outdoor",image:"adidas OT f50 3.jpeg"},
+{brand:"Adidas",type:"Outdoor",name:"Adidas F50 Outdoor",image:"adidas OT f50 4.jpeg"},
+{brand:"Adidas",type:"Outdoor",name:"Adidas F50 Outdoor",image:"adidas F50 OT 7.jpeg"},
+{brand:"Adidas",type:"Outdoor",name:"Adidas Predator Outdoor",image:"adidas predator OT 5.jpeg"},
+{brand:"Adidas",type:"Outdoor",name:"Adidas Outdoor Boot",image:"adidas OT 6.jpeg"},
+{brand:"Saibi",type:"Outdoor",name:"Saibi Outdoor Boot",image:"saibi OT 1.jpeg"},
+{brand:"Saibi",type:"Outdoor",name:"Saibi Outdoor Boot",image:"saibi OT 2.jpeg"},
+{brand:"Saibi",type:"Outdoor",name:"Saibi Outdoor Boot",image:"saibi OT 3.jpeg"}
+];
+const PRICE=10500,WA="94779223994";let cart=[];let filter="all";
+const catalog=document.getElementById("catalog"),search=document.getElementById("search");
+const money=n=>"Rs. "+n.toLocaleString("en-LK");
+function waLink(text){return "https://wa.me/"+WA+"?text="+encodeURIComponent(text)}
+function render(){
+ const term=search.value.trim().toLowerCase();
+ const visible=products.filter(p=>(filter==="all"||p.brand===filter||p.type===filter)&&(`${p.brand} ${p.type} ${p.name}`.toLowerCase().includes(term)));
+ catalog.innerHTML="";
+ const groups=[["Nike Indoor",p=>p.brand==="Nike"&&p.type==="Indoor"],["Adidas Indoor",p=>p.brand==="Adidas"&&p.type==="Indoor"],["Nike Outdoor",p=>p.brand==="Nike"&&p.type==="Outdoor"],["Adidas Outdoor",p=>p.brand==="Adidas"&&p.type==="Outdoor"],["Saibi Outdoor",p=>p.brand==="Saibi"&&p.type==="Outdoor"]];
+ groups.forEach(([title,test])=>{const list=visible.filter(test);if(!list.length)return;const h=document.createElement("h3");h.className="group-title";h.textContent=title;catalog.appendChild(h);const grid=document.createElement("div");grid.className="grid";
+ list.forEach(p=>{const idx=products.indexOf(p),card=document.createElement("article");card.className="product";card.innerHTML=`<div class="photo"><img src="images/${p.image}" alt="${p.name}" loading="lazy"></div><div class="pinfo"><div class="tag">${p.brand} · ${p.type}</div><h3>${p.name}</h3><div class="price">${money(PRICE)}</div><div class="size-row"><label for="size-${idx}">EU size</label><select class="size-select" id="size-${idx}"><option value="">Choose size</option>${[39,40,41,42,43].map(s=>`<option>${s}</option>`).join("")}</select></div><button class="add" data-add="${idx}">ADD TO CART</button></div>`;
+ card.querySelector(".photo").addEventListener("click",()=>openPhoto(p));card.querySelector(".add").addEventListener("click",()=>{const size=card.querySelector("select").value;if(!size){alert("Please choose a size first.");return;}cart.push({product:p,size});updateCart();alert(p.name+" (EU "+size+") added to your cart.");});grid.appendChild(card);});catalog.appendChild(grid);});
+ if(!visible.length)catalog.innerHTML='<p class="no-results">No boots found. Try another search.</p>';
+}
+function updateCart(){document.getElementById("cartCount").textContent=cart.length;document.getElementById("cartTotal").textContent=money(cart.length*PRICE);renderCart()}
+function renderCart(){const box=document.getElementById("cartItems");if(!cart.length){box.innerHTML='<p class="empty-cart">Your cart is empty. Add a pair from the collection first.</p>';document.getElementById("goCheckout").disabled=true;document.getElementById("goCheckout").style.opacity=".5";return;}
+ document.getElementById("goCheckout").disabled=false;document.getElementById("goCheckout").style.opacity="1";box.innerHTML=cart.map((item,i)=>`<div class="cart-line"><img src="images/${item.product.image}" alt=""><div><strong>${item.product.name}</strong><small>${item.product.brand} · ${item.product.type} · EU ${item.size}</small><small>${money(PRICE)}</small></div><button class="remove" data-remove="${i}">Remove</button></div>`).join("");
+ box.querySelectorAll("[data-remove]").forEach(b=>b.addEventListener("click",()=>{cart.splice(Number(b.dataset.remove),1);updateCart();}));
+}
+function show(id){document.getElementById(id).classList.add("show")}function hide(id){document.getElementById(id).classList.remove("show")}
+document.getElementById("openCart").onclick=()=>{renderCart();show("cartOverlay")};
+document.getElementById("goCheckout").onclick=()=>{if(!cart.length)return;hide("cartOverlay");document.getElementById("checkoutSummary").innerHTML=`<p class="sub">Your order: <b style="color:var(--green)">${cart.length} pair(s)</b> · Total <b style="color:var(--green)">${money(cart.length*PRICE)}</b></p>`;show("checkoutOverlay")};
+document.getElementById("backToCart").onclick=()=>{hide("checkoutOverlay");renderCart();show("cartOverlay")};
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>hide(b.dataset.close));
+document.querySelectorAll(".overlay").forEach(o=>o.addEventListener("click",e=>{if(e.target===o)hide(o.id)}));
+document.getElementById("checkoutForm").addEventListener("submit",e=>{e.preventDefault();if(!cart.length){alert("Your cart is empty.");return;}
+ const name=document.getElementById("customerName").value.trim(),phone=document.getElementById("customerPhone").value.trim(),address=document.getElementById("address").value.trim(),city=document.getElementById("city").value.trim(),district=document.getElementById("district").value.trim(),notes=document.getElementById("notes").value.trim();
+ const lines=cart.map((x,i)=>`${i+1}. ${x.product.name} | ${x.product.brand} ${x.product.type} | EU size ${x.size} | ${money(PRICE)}`).join("\n");
+ const msg=`STUDS.LK — NEW ORDER\n\nCUSTOMER DETAILS\nName: ${name}\nContact: ${phone}\nDelivery address: ${address}\nCity: ${city}\nDistrict: ${district||"Not provided"}\n\nORDER\n${lines}\n\nTotal: ${money(cart.length*PRICE)}\nAdditional notes: ${notes||"None"}\n\nPlease confirm availability and delivery details.`;
+ window.open(waLink(msg),"_blank");});
+function openPhoto(p){document.getElementById("photoTitle").textContent=p.name;document.getElementById("photoLarge").src="images/"+p.image;document.getElementById("photoLarge").alt=p.name;show("photoOverlay")}
+document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");filter=b.dataset.filter;render()});
+search.addEventListener("input",render);render();updateCart();
+</script>
+</body></html>
